@@ -1,0 +1,18 @@
+===== STUDENT PERFORMANCE REPORT =====
+
+Arjun - Average: 53.33 - Grade: C
+Rahul - Average: 80.00 - Grade: B
+Sneha - Average: 35.00 - Grade: Fail
+Priya - Average: 90.00 - Grade: A
+
+Top Performer: Priya (90.00)
+
+Subject Performance:
+Math Average: 61.25
+Science Average: 65.75
+English Average: 66.75
+
+Lowest Performing Subject: Math
+
+Students Needing Attention:
+- Sneha
